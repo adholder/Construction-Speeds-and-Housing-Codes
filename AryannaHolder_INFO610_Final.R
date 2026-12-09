@@ -3,7 +3,8 @@ library(dplyr)
 library(stringr)
 library(nycOpenData)
 
-setwd("/Users/aryholder/Documents/Education/Graduate/Pratt/04. Fall 2026/Intro to Stats/Final")
+#replace "~/docs" with your own device's filepath
+setwd("~/docs")
 
 # get the Affordable Housing Production by Building dataset
 raw_affordableHousing <- nyc_any_dataset(
