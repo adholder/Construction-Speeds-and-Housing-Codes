@@ -26,7 +26,7 @@ In the Housing Maintenance Codes Violations dataset, I focused on records where:
 - “Class” is not “I”
 - “Certified Date” is not null.
 <br>
-Because these datasets are owned by the same agency, they used many similar fields, most importantly, the **Building ID**, that I used to join the two.
+Because these datasets are owned by the same agency, they used many similar fields, most importantly, the _Building ID_, that I used to join the two.
 <br>
 
 ## Analysis
