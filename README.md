@@ -34,7 +34,7 @@ The histogram gave me a sense of how much completion times varied. The median wa
 <br>
 In the scatterplot, to my surprise, many buildings had low violation counts across a wide range of durations. I used a simple linear regression to test that relationship. Each 30 day increment of project duration was associated with about 0.113 more qualifying violations per building (p = 0.0000353). The model’s R² was about 0.013, meaning that duration explained less than 1.3% of the variation in violation counts.
 <br>
-Because the outcome was a count, I also fit a Poisson regression. In this model, each increment of 30 days was associated with about 1.62% more expected violations per building (95% CI 0.88% to 2.37%, p = 0.000060) — close to the full-sample estimate of 1.68%.
+Because the outcome was a count, I also fit a Poisson regression. In this model, each increment of 30 days was associated with about 1.62% more expected violations per building (95% CI 0.88% to 2.37%, p = 0.000060), very close to the full-sample estimate of 1.68%.
 
 ## Conclusion and Limitations
 Both models led me to reject the null hypothesis of no association at the 0.05 level; the direction was the opposite of what I expected. Buildings with longer completion times tend to have slightly more violations.
