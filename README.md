@@ -13,6 +13,7 @@ In the Affordable Housing Production by Building dataset, I focused on records w
 - “Project Completion Date” is not null
 - “Reporting Construction Type” is “New Construction”
 - “Project Name” is not “CONFIDENTIAL”.
+<br>
 In the Housing Maintenance Codes Violations dataset, I focused on records where: 
 - “Borough” is “Brooklyn”
 - “Class” is not “I”
