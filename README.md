@@ -7,17 +7,16 @@ Does a new apartment building’s completion time have an impact on how many hou
 ### Hypotheses
 H<sub>0</sub>: Building construction speed has no relationship to housing maintenance code violations<br>H<sub>A</sub>: Building construction speed has an indirect relationship to housing maintenance code violations
 ### Sourcing
-I am using two datasets curated by the NYC Department of Housing Preservation & Development (HPD), hosted on the NYC Open Data portal: [Housing Maintenance Code Violations](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Violations/wvxf-dwi5/about_data) and [Affordable Housing Production by Building](https://data.cityofnewyork.us/Housing-Development/Affordable-Housing-Production-by-Building/hg8x-zxpr/about_data). Because these datasets are owned by the same agency, they used many similar fields, most importantly, the **Building ID**, that I used to join the two. 
-_Find the cleaned files for the Housing Maintenance Code Violations in [this folder](https://drive.google.com/drive/folders/1gY9ThekRk7OwHpcPKOXslWE4wlYI_S9n?usp=sharing)._
+I am using two datasets curated by the NYC Department of Housing Preservation & Development (HPD), hosted on the NYC Open Data portal: [Housing Maintenance Code Violations](https://data.cityofnewyork.us/Housing-Development/Housing-Maintenance-Code-Violations/wvxf-dwi5/about_data) and [Affordable Housing Production by Building](https://data.cityofnewyork.us/Housing-Development/Affordable-Housing-Production-by-Building/hg8x-zxpr/about_data). Because these datasets are owned by the same agency, they used many similar fields, most importantly, the **Building ID**, that I used to join the two.<br><br>_Find the cleaned files for the Housing Maintenance Code Violations in [this folder](https://drive.google.com/drive/folders/1gY9ThekRk7OwHpcPKOXslWE4wlYI_S9n?usp=sharing)._
 ### Cleaning
-In the Affordable Housing Production by Building dataset, I focused on records where
-“Project Completion Date” is not null
-“Reporting Construction Type” is “New Construction”
-“Project Name” is not “CONFIDENTIAL”.
-In the Housing Maintenance Codes Violations dataset, I focused on records where 
-“Borough” is “Brooklyn”
-“Class” is not “I”
-“Certified Date” is not null
+In the Affordable Housing Production by Building dataset, I focused on records where:
+- “Project Completion Date” is not null
+- “Reporting Construction Type” is “New Construction”
+- “Project Name” is not “CONFIDENTIAL”.
+In the Housing Maintenance Codes Violations dataset, I focused on records where: 
+- “Borough” is “Brooklyn”
+- “Class” is not “I”
+- “Certified Date” is not null
 ## Analysis
 After cleaning the data, my analysis comprised of 1,329 buildings. I measured the duration of these buildings’ construction from their start date to completion date and expressed it in 30-day months, to make it easier to absorb than only counting days. 
 The histogram gave me a sense of how much completion times varied. The median was 17.23 months, which is indicated by the vertical abline. The most common range was about five to ten months, with a right-skewed distribution, and a few durations around 120 months. 
